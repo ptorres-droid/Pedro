@@ -1,9 +1,4 @@
 # Pedro viaje
-Quiero que desarrolles una página web completa para organizar un viaje de 7 días a Barcelona, del 5 al 11 de abril de 2027, saliendo desde Madrid.
-
-Utiliza HTML, CSS y JavaScript. La página debe tener un diseño moderno, atractivo, organizado y fácil de utilizar.
-
-La web debe incluir las siguientes secciones:
 
 1. **Ruta del viaje**
    - Mostrar un itinerario de 7 días.
@@ -49,5 +44,3 @@ IMPORTANTE:
 - El código debe funcionar correctamente.
 - No utilizar datos ficticios como si fueran reservas confirmadas.
 - Incluir comentarios en el código para facilitar su comprensión.
-
-El resultado debe parecer una aplicación profesional para organizar un viaje.
