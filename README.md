@@ -1,3 +1,30 @@
+## RA5 viaje
+
+Nombre: Pedro Torres Escobedo
+
+Gmail: ptorres@elpuig.xeill.net
+
+Asignatura: SMX 0228 Aplicacions web
+
+
+## Fase 1
+# El correo
+# 1. Herramientas de Google
+Google ofrece varias herramientas que sirven para gestionar información, mantener el contacto con otras personas y realizar tareas a través de Internet.
+
+| Herramienta | Para qué sirve | Quién la utiliza |
+|---|---|---|
+| GitHub Repositories | Guardar y organizar proyectos de programación. | Programadores y estudiantes. |
+| GitHub Pages | Crear y publicar páginas web. | Diseñadores y desarrolladores. |
+| GitHub Actions | Automatizar tareas y pruebas de código. | Desarrolladores y empresas. |
+| GitHub Issues | Registrar errores y organizar tareas pendientes. | Equipos de programación. |
+| GitHub Discussions | Compartir ideas y resolver dudas sobre proyectos. | Comunidades y programadores. |
+| GitHub Codespaces | Programar desde un entorno de trabajo en Internet. | Estudiantes y desarrolladores. |
+
+
+
+
+
 FILTRES GMAIL
 <img width="1920" height="1080" alt="Captura desde 2026-12-10 12-00-11" src="https://github.com/user-attachments/assets/242015aa-50d9-4f6d-a292-5100a360dc25" />
 <img width="1920" height="1080" alt="Captura desde 2026-12-10 12-01-20" src="https://github.com/user-attachments/assets/0fb41d1e-cddd-4006-bb07-a54fbefd7fbb" />
