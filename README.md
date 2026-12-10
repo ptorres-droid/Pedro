@@ -1,3 +1,4 @@
+FILTRES GMAIL
 <img width="1920" height="1080" alt="Captura desde 2026-12-10 12-00-11" src="https://github.com/user-attachments/assets/242015aa-50d9-4f6d-a292-5100a360dc25" />
 <img width="1920" height="1080" alt="Captura desde 2026-12-10 12-01-20" src="https://github.com/user-attachments/assets/0fb41d1e-cddd-4006-bb07-a54fbefd7fbb" />
 <img width="1920" height="1080" alt="Captura desde 2026-12-10 12-03-06" src="https://github.com/user-attachments/assets/0cf46c6d-8012-49bf-9cb1-9cc34843d81c" />
