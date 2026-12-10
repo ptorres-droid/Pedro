@@ -2,8 +2,8 @@
 <img width="1920" height="1080" alt="Captura desde 2026-12-10 12-01-20" src="https://github.com/user-attachments/assets/0fb41d1e-cddd-4006-bb07-a54fbefd7fbb" />
 <img width="1920" height="1080" alt="Captura desde 2026-12-10 12-03-06" src="https://github.com/user-attachments/assets/0cf46c6d-8012-49bf-9cb1-9cc34843d81c" />
 <img width="1920" height="1080" alt="Captura desde 2026-12-10 12-03-54" src="https://github.com/user-attachments/assets/4714dce8-0cb3-4f66-808c-ec2bf4ea3b1a" />
-<img width="1920" height="1080" alt="Captura desde 2026-12-10 12-07-55" src="https://github.com/user-attachments/assets/bea563d5-47f2-4dbf-a264-ec24c0ef788c" />
 <img width="1920" height="1080" alt="Captura desde 2026-12-10 12-05-19" src="https://github.com/user-attachments/assets/70b38982-0573-4b6c-bb19-1b93ca77907e" />
+<img width="1920" height="1080" alt="Captura desde 2026-12-10 12-07-55" src="https://github.com/user-attachments/assets/882658a2-42ad-4118-b5e5-2619b04ea96c" />
 
 
 
