@@ -26,6 +26,26 @@ Google ofrece varias herramientas que sirven para gestionar información, manten
 La diferencia entre IMAP y POP3 es que la IMAP guarda y sincroniza el correo en el servidor para verlos en varios dispositivos mientras que POP3 descarga el equipo local y los borra del servidor
 
 ## Etiqueta verde
+<img width="1839" height="894" alt="Captura desde 2026-12-10 13-56-41" src="https://github.com/user-attachments/assets/cd3babe3-52de-4d41-bffc-f92042f58332" />
+
+# 4.cinco filtros
+
+| # | Criterio | Acción |
+|---|---|---|
+| 1 | Si el mensaje incluye `puig` | Añadir la etiqueta **institut**. |
+| 2 | Si el mensaje contiene `publicitat` | No mostrarlo en Recibidos y guardarlo en **Promociones**. |
+| 3 | Si el remitente es `juanmorote@elpuig.xeill.net` | Señalar el correo como **importante**. |
+| 4 | Si el remitente es `caridadcastillo@elpuig.xeill.net` | Darle prioridad marcándolo como **importante**. |
+| 5 | Si el remitente es `laldave@elpuig.xeill.net` | Marcar el correo con una **estrella**. |
+
+
+**Puig:**
+
+
+
+
+
+
 
 
 
