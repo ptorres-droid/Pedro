@@ -9,6 +9,9 @@ FILTRES GMAIL
 
 
 
+<img width="1920" height="1080" alt="Captura desde 2026-12-10 12-12-20" src="https://github.com/user-attachments/assets/6fec665c-48a9-4f07-9b61-71d0145bb673" />
+
+
 
 
 
