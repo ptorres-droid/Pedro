@@ -1,4 +1,5 @@
-<img width="1920" height="1080" alt="Captura desde 2026-12-10 11-56-49" src="https://github.com/user-attachments/assets/c3ccff20-7a3f-4921-b08d-5212986c2a83" />
+<img width="1920" height="1080" alt="Captura desde 2026-12-10 12-01-20" src="https://github.com/user-attachments/assets/86a90dc8-56a4-4e4a-8e4f-227ec73a61bc" />
+<img width="1920" height="1080" alt="Captura desde 2026-12-10 12-00-11" src="https://github.com/user-attachments/assets/242015aa-50d9-4f6d-a292-5100a360dc25" />
 
 
 
