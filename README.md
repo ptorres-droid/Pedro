@@ -4,7 +4,7 @@ FILTRES GMAIL
 <img width="1920" height="1080" alt="Captura desde 2026-12-10 12-03-06" src="https://github.com/user-attachments/assets/0cf46c6d-8012-49bf-9cb1-9cc34843d81c" />
 <img width="1920" height="1080" alt="Captura desde 2026-12-10 12-03-54" src="https://github.com/user-attachments/assets/4714dce8-0cb3-4f66-808c-ec2bf4ea3b1a" />
 <img width="1920" height="1080" alt="Captura desde 2026-12-10 12-05-19" src="https://github.com/user-attachments/assets/70b38982-0573-4b6c-bb19-1b93ca77907e" />
-<img width="1920" height="1080" alt="Captura desde 2026-12-10 12-07-55" src="https://github.com/user-attachments/assets/882658a2-42ad-4118-b5e5-2619b04ea96c" />
+
 
 
 
@@ -31,6 +31,25 @@ FILTRES GMAIL
 CORREU ENTRE DOS COMPTES
 <img width="1920" height="1080" alt="Captura desde 2026-12-10 12-12-20" src="https://github.com/user-attachments/assets/6fec665c-48a9-4f07-9b61-71d0145bb673" />
 La diferencia entre IMAP y POP3 es que la IMAP guarda y sincroniza el correo en el servidor para verlos en varios dispositivos mientras que POP3 descarga el equipo local y los borra del servidor
+
+<img width="1920" height="1080" alt="Captura desde 2026-12-10 12-07-55" src="https://github.com/user-attachments/assets/d25e15c0-c994-4d51-94a4-5323474af04f" />
+<img width="1920" height="1080" alt="Captura desde 2026-12-10 13-39-48" src="https://github.com/user-attachments/assets/3dcb0329-0a20-4e3d-997c-e4110fb89530" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
