@@ -22,7 +22,6 @@
 
 
 
-
 # Pedro viaje
 
 1. **Ruta del viaje**
