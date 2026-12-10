@@ -40,9 +40,20 @@ La diferencia entre IMAP y POP3 es que la IMAP guarda y sincroniza el correo en 
 
 
 **Puig:**
+<img width="1839" height="894" alt="Captura desde 2026-12-10 14-01-41" src="https://github.com/user-attachments/assets/8f356e1a-96cc-4a61-bc5d-e2bd2cdde5c1" />
+
+**Publicitat:**
+<img width="1839" height="894" alt="Captura desde 2026-12-10 14-03-16" src="https://github.com/user-attachments/assets/88252e43-02eb-4166-ae2e-7704c4224246" />
+
+**juanmorote@elpuig.xeill.net**
+<img width="1839" height="894" alt="Captura desde 2026-12-10 14-04-50" src="https://github.com/user-attachments/assets/07efb999-a9ea-4c33-ae72-fe838794934c" />
+
+**caridadcastillo@elpuig.xeill.net**
+<img width="1839" height="894" alt="Captura desde 2026-12-10 14-05-31" src="https://github.com/user-attachments/assets/a099508b-3374-48f8-8ddb-034ebaa29fcb" />
 
 
-
+**laldave@elpuig.xeill.net**
+<img width="1839" height="894" alt="imagen" src="https://github.com/user-attachments/assets/a002aeb4-70b2-43d2-999d-6120cfb96a3a" />
 
 
 
@@ -50,11 +61,6 @@ La diferencia entre IMAP y POP3 es que la IMAP guarda y sincroniza el correo en 
 
 
 FILTRES GMAIL
-<img width="1920" height="1080" alt="Captura desde 2026-12-10 12-00-11" src="https://github.com/user-attachments/assets/242015aa-50d9-4f6d-a292-5100a360dc25" />
-<img width="1920" height="1080" alt="Captura desde 2026-12-10 12-01-20" src="https://github.com/user-attachments/assets/0fb41d1e-cddd-4006-bb07-a54fbefd7fbb" />
-<img width="1920" height="1080" alt="Captura desde 2026-12-10 12-03-06" src="https://github.com/user-attachments/assets/0cf46c6d-8012-49bf-9cb1-9cc34843d81c" />
-<img width="1920" height="1080" alt="Captura desde 2026-12-10 12-03-54" src="https://github.com/user-attachments/assets/4714dce8-0cb3-4f66-808c-ec2bf4ea3b1a" />
-<img width="1920" height="1080" alt="Captura desde 2026-12-10 12-05-19" src="https://github.com/user-attachments/assets/70b38982-0573-4b6c-bb19-1b93ca77907e" />
 
 
 
