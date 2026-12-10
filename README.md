@@ -1,3 +1,9 @@
+<img width="1920" height="1080" alt="Captura desde 2026-12-10 11-56-49" src="https://github.com/user-attachments/assets/c3ccff20-7a3f-4921-b08d-5212986c2a83" />
+
+
+
+
+
 # Pedro viaje
 
 1. **Ruta del viaje**
