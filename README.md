@@ -56,6 +56,14 @@ La diferencia entre IMAP y POP3 es que la IMAP guarda y sincroniza el correo en 
 <img width="1839" height="894" alt="imagen" src="https://github.com/user-attachments/assets/a002aeb4-70b2-43d2-999d-6120cfb96a3a" />
 
 
+# Respuesta automática
+<img width="1839" height="894" alt="imagen" src="https://github.com/user-attachments/assets/af2ce9eb-a5bc-4717-b52b-bff3640ff816" />
+
+## fhuiwf
+
+
+
+
 
 
 
