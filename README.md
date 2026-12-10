@@ -22,6 +22,10 @@ Google ofrece varias herramientas que sirven para gestionar información, manten
 | GitHub Codespaces | Programar desde un entorno de trabajo en Internet. | Estudiantes y desarrolladores. |
 
 
+## Diferencias entre IMAP y POP3
+La diferencia entre IMAP y POP3 es que la IMAP guarda y sincroniza el correo en el servidor para verlos en varios dispositivos mientras que POP3 descarga el equipo local y los borra del servidor
+
+## Etiqueta verde
 
 
 
@@ -53,14 +57,6 @@ FILTRES GMAIL
 
 
 
-
-
-CORREU ENTRE DOS COMPTES
-<img width="1920" height="1080" alt="Captura desde 2026-12-10 12-12-20" src="https://github.com/user-attachments/assets/6fec665c-48a9-4f07-9b61-71d0145bb673" />
-La diferencia entre IMAP y POP3 es que la IMAP guarda y sincroniza el correo en el servidor para verlos en varios dispositivos mientras que POP3 descarga el equipo local y los borra del servidor
-
-<img width="1920" height="1080" alt="Captura desde 2026-12-10 12-07-55" src="https://github.com/user-attachments/assets/d25e15c0-c994-4d51-94a4-5323474af04f" />
-<img width="1920" height="1080" alt="Captura desde 2026-12-10 13-39-48" src="https://github.com/user-attachments/assets/3dcb0329-0a20-4e3d-997c-e4110fb89530" />
 
 
 
